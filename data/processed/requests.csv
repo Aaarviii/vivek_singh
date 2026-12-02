@@ -1,0 +1,81 @@
+request_id,master_id,is_held_in_catalogue,raw_isbn,clean_isbn,title,category,raw_category,branch,request_date,status,est_price
+REQ-0014,M-0010,1,978-9-23-115393-8,9789231153938,Atlas of World History,Reference,Reference Books,North,2025-06-21,Open,875
+REQ-0058,M-0093,1,,,The Guide,Fiction,Fiction,North,2026-03-25,Rejected,500
+REQ-0074,,0,1391693558,9781391693552,The Golden Road,History,history,East,2026-03-18,Open,799
+REQ-0066,,0,0521688108,9780521688109,The Anxious Generation,Self-Help,Self Help,Central,2026-04-04,Open,625
+REQ-0036,M-0082,1,9781111072667,9781111072667,The Anarchy,History,history,North,2026-05-15,Fulfilled,625
+REQ-0021,M-0042,1,978-0-85-105631-9,9780851056319,Harry Potter and the Philosopher's Stone,Children,kids,East,2026-01-25,Rejected,750
+REQ-0078,,0,982169635X,9789821696357,The Wild Robot Protects,Children,Children's,East,2026-02-21,Approved,399
+REQ-0040,M-0058,1,,,Malgudi Days,Fiction,Fiction,Central,2025-12-26,Approved,925
+REQ-0034,M-0090,1,9780111092088,9780111092088,The Gene,Science & Technology,Science,North,2025-12-11,Open,400
+REQ-0024,M-0042,1,,,Harry Potter and the Philosopher's Stone,Children,Children's,East,2025-08-02,Fulfilled,750
+REQ-0006,M-0090,1,0111092086,9780111092088,The Gene,Science & Technology,Science & Technology,North,2026-02-26,Open,400
+REQ-0012,M-0120,1,0621063142,9780621063141,Wonder,Children,Kids,North,2026-01-01,Open,575
+REQ-0070,,0,9811690510,9789811690518,Knife,Biography,Biographies,North,2026-05-16,Open,575
+REQ-0056,M-0115,1,1101007338,9781101007334,Train to Pakistan,Fiction,Fiction,Central,2026-04-11,Open,500
+REQ-0080,,0,155169767X,9781551697673,Slow Productivity,Self-Help,Personal Development,East,2026-06-04,Approved,499
+REQ-0057,M-0096,1,9788561019280,9788561019280,The Kite Runner,Fiction,Fiction,East,2026-05-22,Open,775
+REQ-0029,M-0107,1,9781781022382,9781781022382,The Silent Patient,Fiction,General Fiction,East,2026-06-20,Rejected,550
+REQ-0009,M-0116,1,9788321127781,9788321127781,Unbreakable,Biography,biography,North,2025-07-03,Open,725
+REQ-0023,M-0019,1,9571053716,9789571053714,Charlotte's Web,Children,Kids,East,2025-11-29,Open,425
+REQ-0017,M-0112,1,9788411094764,9788411094764,"Thinking, Fast and Slow",Science & Technology,Science & Technology,East,2026-06-09,Open,900
+REQ-0032,M-0058,1,9789231009648,9789231009648,Malgudi Days,Fiction,Fiction,East,2025-06-14,Open,925
+REQ-0030,M-0047,1,9788761087881,9788761087881,Incarnations,History,History,North,2025-12-17,Open,800
+REQ-0047,M-0007,1,978-0-17-102480-7,9780171024807,All the Light We Cannot See,Fiction,Fiction,Central,2025-06-22,Fulfilled,550
+REQ-0042,M-0019,1,978-9-57-105371-4,9789571053714,Charlotte's Web,Children,Children,Central,2026-01-01,Open,425
+REQ-0046,M-0102,1,9788801100105,9788801100105,The Pragmatic Programmer,Science & Technology,Science & Technology,Central,2026-02-21,Approved,400
+REQ-0052,M-0040,1,9789371142809,9789371142809,Grit,Self-Help,Self Help,East,2026-03-15,Open,875
+REQ-0027,M-0098,1,1781049815,9781781049815,The Magic Drum,Children,Kids,North,2026-05-14,Open,625
+REQ-0007,M-0031,1,9789301115194,9789301115194,Educated,Biography,Biographies,East,2026-04-26,Rejected,825
+REQ-0022,M-0107,1,9781781022382,9781781022382,The Silent Patient,Fiction,Fiction,North,2025-10-27,Open,550
+REQ-0079,,0,978-1-55-169767-3,9781551697673,Slow Productivity,Self-Help,self-help,Central,2026-05-06,Open,499
+REQ-0048,M-0065,1,9789581119219,9789581119219,Open,Biography,Biography,Central,2025-12-21,Open,900
+REQ-0073,,0,978-1-39-169355-2,9781391693552,The Golden Road,History,History & Heritage,East,2026-04-08,Open,799
+REQ-0037,M-0027,1,,,Diary of a Wimpy Kid,Children,Children,North,2025-06-30,Open,675
+REQ-0008,M-0047,1,978-8-76-108788-1,9788761087881,Incarnations,History,history,North,2026-02-20,Fulfilled,800
+REQ-0004,M-0119,1,978-9-80-110969-3,9789801109693,Wings of Fire,Biography,Biographies,Central,2026-04-16,Rejected,475
+REQ-0005,M-0035,1,8681028863,9788681028865,Foundation,Science Fiction,sci-fi,North,2025-08-02,Approved,825
+REQ-0069,,0,978-9-81-169051-8,9789811690518,Knife,Biography,Biography,East,2026-06-23,Open,575
+REQ-0059,M-0079,1,,,Swami and Friends,Children,Children's,North,2026-06-01,Fulfilled,875
+REQ-0039,M-0112,1,978-8-41-109476-4,9788411094764,"Thinking, Fast and Slow",Science & Technology,Technology,North,2026-02-27,Open,900
+REQ-0076,,0,0811695077,9780811695077,Supremacy,Science & Technology,Science & Technology,Central,2026-04-29,Approved,650
+REQ-0063,,0,978-8-78-168687-3,9788781686873,Co-Intelligence,Science & Technology,Technology,East,2026-06-12,Open,549
+REQ-0043,M-0042,1,9780851056319,9780851056319,Harry Potter And The Philosopher'S Stone,Children,Childrens,Central,2026-06-10,Open,750
+REQ-0001,M-0027,1,978-1-53-106719-9,9781531067199,Diary Of A Wimpy Kid,Children,Children's,East,2026-03-23,Open,675
+REQ-0015,M-0031,1,978-9-30-111519-4,9789301115194,Educated,Biography,Memoir,North,2026-06-20,Open,825
+REQ-0031,M-0090,1,9780111092088,9780111092088,The Gene,Science & Technology,Tech,Central,2026-06-04,Approved,400
+REQ-0011,M-0075,1,978-0-78-112625-0,9780781126250,Shoe Dog,Biography,Memoir,North,2026-03-20,Open,450
+REQ-0075,,0,978-0-81-169507-7,9780811695077,Supremacy,Science & Technology,Science & Technology,North,2026-03-28,Open,650
+REQ-0003,M-0098,1,1781049815,9781781049815,The Magic Drum,Children,kids,North,2026-04-11,Open,625
+REQ-0067,,0,978-1-34-168917-8,9781341689178,Orbital,Fiction,fiction,Central,2026-03-13,Open,499
+REQ-0060,M-0046,1,9788521133285,9788521133285,Ikigai,Self-Help,Personal Development,East,2026-04-03,Open,325
+REQ-0064,,0,8781686870,9788781686873,Co-Intelligence,Science & Technology,Sci & Tech,Central,2026-06-09,Open,549
+REQ-0020,M-0099,1,978-8-84-103176-6,9788841031766,The Martian,Science Fiction,Science-Fiction,Central,2026-02-12,Open,350
+REQ-0061,,0,978-8-83-168524-5,9788831685245,Nexus,History,World History,Central,2026-06-05,Open,599
+REQ-0051,M-0102,1,,,The Pragmatic Programmer,Science & Technology,Science & Technology,North,2026-03-20,Open,400
+REQ-0038,M-0119,1,9801109696,9789801109693,Wings of Fire,Biography,Memoir,Central,2026-02-25,Open,475
+REQ-0065,,0,978-0-52-168810-9,9780521688109,The Anxious Generation,Self-Help,Self-Help,East,2026-03-31,Open,625
+REQ-0077,,0,978-9-82-169635-7,9789821696357,The Wild Robot Protects,Children,Children,East,2026-04-12,Open,399
+REQ-0035,M-0031,1,9789301115194,9789301115194,Educated,Biography,Biography,East,2025-10-24,Open,825
+REQ-0026,M-0119,1,978-9-80-110969-3,9789801109693,Wings of Fire,Biography,Biography,East,2025-08-03,Open,475
+REQ-0018,M-0035,1,978-8-68-102886-5,9788681028865,Foundation,Science Fiction,SciFi,East,2025-10-22,Open,825
+REQ-0050,M-0064,1,9789861035666,9789861035666,Neuromancer,Science Fiction,SciFi,Central,2025-11-22,Open,600
+REQ-0071,,0,978-9-25-169214-1,9789251692141,Children of Memory,Science Fiction,sci-fi,Central,2026-01-22,Open,520
+REQ-0054,M-0061,1,978-8-80-105079-0,9788801050790,Matilda,Children,Children's,Central,2026-02-26,Open,725
+REQ-0033,M-0099,1,978-8-84-103176-6,9788841031766,The Martian,Science Fiction,Sci-Fi,East,2026-03-09,Open,350
+REQ-0016,M-0107,1,1781022380,9781781022382,The Silent Patient,Fiction,fiction,North,2026-06-05,Approved,550
+REQ-0044,M-0090,1,,,The Gene,Science & Technology,Science,East,2025-06-22,Rejected,400
+REQ-0041,M-0016,1,8101139931,9788101139935,Can't Hurt Me,Self-Help,Self Help,Central,2026-04-05,Open,875
+REQ-0068,,0,1341689174,9781341689178,Orbital,Fiction,FICTION,East,2026-05-05,Open,499
+REQ-0025,M-0019,1,9789571053714,9789571053714,Charlotte's Web,Children,Children,East,2025-07-17,Approved,425
+REQ-0019,M-0052,1,9780811106863,9780811106863,Introduction to Algorithms,Science & Technology,Sci & Tech,East,2025-06-12,Open,800
+REQ-0013,M-0016,1,9788101139935,9788101139935,Can't Hurt Me,Self-Help,Self-Help,North,2025-09-18,Open,875
+REQ-0055,M-0108,1,978-0-37-107949-2,9780371079492,The Silk Roads,History,history,North,2026-05-08,Open,275
+REQ-0062,,0,8831685244,9788831685245,Nexus,History,History & Heritage,Central,2026-05-28,Open,599
+REQ-0072,,0,9251692149,9789251692141,Children of Memory,Science Fiction,SciFi,East,2026-03-11,Open,520
+REQ-0002,M-0107,1,,,The Silent Patient,Fiction,Fiction,North,2026-01-27,Open,550
+REQ-0028,M-0098,1,1781049815,9781781049815,The Magic Drum,Children,Children,North,2025-09-24,Open,625
+REQ-0010,M-0019,1,9571053716,9789571053714,Charlotte's Web,Children,Children's,East,2026-05-23,Open,425
+REQ-0053,M-0013,1,9780301044187,9780301044187,Brave New World,Science Fiction,Science Fiction,Central,2025-10-27,Approved,625
+REQ-0045,M-0058,1,9789231009648,9789231009648,Malgudi Days,Fiction,FICTION,North,2026-02-08,Open,925
+REQ-0049,M-0002,1,8501089206,9788501089205,A Brief History of Time,Science & Technology,Sci & Tech,Central,2025-11-12,Open,775

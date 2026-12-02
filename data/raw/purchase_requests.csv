@@ -1,0 +1,81 @@
+request_id,isbn,title,category,branch,request_date,status,est_price
+REQ-0014,978-9-23-115393-8,Atlas of World History,Reference Books,North,2025-06-21,Open,875
+REQ-0058,,The Guide,Fiction,North,2026-03-25,Rejected,500
+REQ-0074,1391693558,The Golden Road,history,East,2026-03-18,Open,799
+REQ-0066,0521688108,The Anxious Generation,Self Help,Central,2026-04-04,Open,625
+REQ-0036,9781111072667,THE ANARCHY,history,North,2026-05-15,Fulfilled,625
+REQ-0021,978-0-85-105631-9,Harry Potter and the Philosopher's Stone,kids ,East,2026-01-25,Rejected,750
+REQ-0078,982169635X,The Wild Robot Protects,Children's,East,2026-02-21,Approved,399
+REQ-0040,,Malgudi Days,Fiction ,Central,2025-12-26,Approved,925
+REQ-0034,9780111092088,The Gene,Science,North,2025-12-11,Open,400
+REQ-0024,,Harry Potter and the Philosopher's Stone,Children's,East,2025-08-02,Fulfilled,750
+REQ-0006,0111092086,The Gene,Science & Technology,North,2026-02-26,Open,400
+REQ-0012,0621063142,Wonder,Kids,North,2026-01-01,Open,575
+REQ-0070,9811690510,Knife,Biographies,North,2026-05-16,Open,575
+REQ-0056,1101007338,Train to Pakistan,Fiction,Central,2026-04-11,Open,500
+REQ-0080,155169767X,Slow Productivity,Personal Development,East,2026-06-04,Approved,499
+REQ-0057,9788561019280,THE KITE RUNNER,Fiction,East,2026-05-22,Open,775
+REQ-0029,9781781022382,THE SILENT PATIENT,General Fiction,East,2026-06-20,Rejected,550
+REQ-0009,9788321127781,Unbreakable,biography ,North,2025-07-03,Open,725
+REQ-0023,9571053716,Charlotte's Web,Kids,East,2025-11-29,Open,425
+REQ-0017,9788411094764,"Thinking, Fast and Slow",Science & Technology,East,2026-06-09,Open,900
+REQ-0032,9789231009648,Malgudi Days,Fiction,East,2025-06-14,Open,925
+REQ-0030,9788761087881,Incarnations,History,North,2025-12-17,Open,800
+REQ-0047,978-0-17-102480-7,All the Light We Cannot See,Fiction ,Central,2025-06-22,Fulfilled,550
+REQ-0042,978-9-57-105371-4,Charlotte's Web,Children,Central,2026-01-01,Open,425
+REQ-0046,9788801100105,The Pragmatic Programmer,Science & Technology,Central,2026-02-21,Approved,400
+REQ-0052,9789371142809,Grit,Self Help,East,2026-03-15,Open,875
+REQ-0027,1781049815,The Magic Drum,Kids,North,2026-05-14,Open,625
+REQ-0007,9789301115194,Educated,Biographies,East,2026-04-26,Rejected,825
+REQ-0022,9781781022382,THE SILENT PATIENT,Fiction,North,2025-10-27,Open,550
+REQ-0079,978-1-55-169767-3,Slow Productivity,self-help,Central,2026-05-06,Open,499
+REQ-0048,9789581119219,Open,Biography,Central,2025-12-21,Open,900
+REQ-0073,978-1-39-169355-2,The Golden Road,History & Heritage,East,2026-04-08,Open,799
+REQ-0037,,Diary of a Wimpy Kid,Children,North,2025-06-30,Open,675
+REQ-0008,978-8-76-108788-1,INCARNATIONS,history,North,2026-02-20,Fulfilled,800
+REQ-0004,978-9-80-110969-3,Wings of Fire,Biographies,Central,2026-04-16,Rejected,475
+REQ-0005,8681028863,Foundation,sci-fi,North,2025-08-02,Approved,825
+REQ-0069,978-9-81-169051-8,Knife,Biography,East,2026-06-23,Open,575
+REQ-0059,,Swami and Friends,Children's,North,2026-06-01,Fulfilled,875
+REQ-0039,978-8-41-109476-4,"Thinking, Fast and Slow",Technology,North,2026-02-27,Open,900
+REQ-0076,0811695077,Supremacy,Science & Technology,Central,2026-04-29,Approved,650
+REQ-0063,978-8-78-168687-3,Co-Intelligence,Technology,East,2026-06-12,Open,549
+REQ-0043,9780851056319,HARRY POTTER AND THE PHILOSOPHER'S STONE,Childrens,Central,2026-06-10,Open,750
+REQ-0001,978-1-53-106719-9,DIARY OF A WIMPY KID,Children's,East,2026-03-23,Open,675
+REQ-0015,978-9-30-111519-4,EDUCATED,Memoir,North,2026-06-20,Open,825
+REQ-0031,9780111092088,The Gene,Tech,Central,2026-06-04,Approved,400
+REQ-0011,978-0-78-112625-0,Shoe Dog,Memoir,North,2026-03-20,Open,450
+REQ-0075,978-0-81-169507-7,Supremacy,Science & Technology,North,2026-03-28,Open,650
+REQ-0003,1781049815,The Magic Drum,kids ,North,2026-04-11,Open,625
+REQ-0067,978-1-34-168917-8,Orbital,fiction,Central,2026-03-13,Open,499
+REQ-0060,9788521133285,Ikigai,Personal Development,East,2026-04-03,Open,325
+REQ-0064,8781686870,Co-Intelligence,Sci & Tech,Central,2026-06-09,Open,549
+REQ-0020,978-8-84-103176-6,The Martian,Science-Fiction,Central,2026-02-12,Open,350
+REQ-0061,978-8-83-168524-5,Nexus,World History,Central,2026-06-05,Open,599
+REQ-0051,,The Pragmatic Programmer,Science & Technology,North,2026-03-20,Open,400
+REQ-0038,9801109696,Wings of Fire,Memoir,Central,2026-02-25,Open,475
+REQ-0065,978-0-52-168810-9,The Anxious Generation,Self-Help,East,2026-03-31,Open,625
+REQ-0077,978-9-82-169635-7,The Wild Robot Protects,Children,East,2026-04-12,Open,399
+REQ-0035,9789301115194,Educated,Biography,East,2025-10-24,Open,825
+REQ-0026,978-9-80-110969-3,Wings of Fire,Biography,East,2025-08-03,Open,475
+REQ-0018,978-8-68-102886-5,Foundation,SciFi,East,2025-10-22,Open,825
+REQ-0050,9789861035666,NEUROMANCER,SciFi,Central,2025-11-22,Open,600
+REQ-0071,978-9-25-169214-1,Children of Memory,sci-fi,Central,2026-01-22,Open,520
+REQ-0054,978-8-80-105079-0,Matilda,Children's,Central,2026-02-26,Open,725
+REQ-0033,978-8-84-103176-6,The Martian,Sci-Fi,East,2026-03-09,Open,350
+REQ-0016,1781022380,The Silent Patient,fiction,North,2026-06-05,Approved,550
+REQ-0044,,The Gene,Science,East,2025-06-22,Rejected,400
+REQ-0041,8101139931,Can't Hurt Me,Self Help,Central,2026-04-05,Open,875
+REQ-0068,1341689174,Orbital,FICTION,East,2026-05-05,Open,499
+REQ-0025,9789571053714,Charlotte's Web,Children,East,2025-07-17,Approved,425
+REQ-0019,9780811106863,Introduction to Algorithms,Sci & Tech,East,2025-06-12,Open,800
+REQ-0013,9788101139935,Can't Hurt Me,Self-Help,North,2025-09-18,Open,875
+REQ-0055,978-0-37-107949-2,The Silk Roads,history,North,2026-05-08,Open,275
+REQ-0062,8831685244,Nexus,History & Heritage,Central,2026-05-28,Open,599
+REQ-0072,9251692149,Children of Memory,SciFi,East,2026-03-11,Open,520
+REQ-0002,,The Silent Patient,Fiction,North,2026-01-27,Open,550
+REQ-0028,1781049815,The Magic Drum,Children,North,2025-09-24,Open,625
+REQ-0010,9571053716,Charlotte's Web,Children's,East,2026-05-23,Open,425
+REQ-0053,9780301044187,Brave New World,Science Fiction,Central,2025-10-27,Approved,625
+REQ-0045,9789231009648,Malgudi Days,FICTION,North,2026-02-08,Open,925
+REQ-0049,8501089206,A Brief History of Time,Sci & Tech,Central,2025-11-12,Open,775

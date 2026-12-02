@@ -1,0 +1,183 @@
+record_id,master_id,raw_isbn,clean_isbn,raw_title,clean_title,author,clean_author,raw_category,clean_category,branch,copies,publication_year,title_author_key,is_duplicate_record,duplicate_group_id
+CAT-0060,M-0004,978-9-16-108120-2,9789161081202,A History of Ancient and Early Medieval India,A History of Ancient and Early Medieval India,Upinder Singh,Upinder Singh,World History,History,Central,4,2008,a history of ancient and early medieval india||upinder singh,0,
+CAT-0168,M-0007,978-0-17-102480-7,9780171024807,All the Light We Cannot See,All the Light We Cannot See,Anthony Doerr,Anthony Doerr,FICTION,Fiction,North,2,2014,all the light we cannot see||anthony doerr,1,DUP-001
+CAT-0027,M-0064,9-86-103566-4,9789861035666,Neuromancer,Neuromancer,William Gibson,William Gibson,sci-fi,Science Fiction,East,4,1984,neuromancer||william gibson,0,
+CAT-0047,M-0120,9780621063141,9780621063141,Wonder,Wonder,R.J. Palacio,R.J. Palacio,Children's,Children,East,2,2012,wonder||rj palacio,0,
+CAT-0165,M-0079,,,swami and friends,swami and friends,R.K. Narayan,R.K. Narayan,Children's,Children,Central,2,1935,swami and friends||rk narayan,1,DUP-002
+CAT-0035,M-0092,9780491046732,9780491046732,The Gollancz Book of South Asian Science Fiction,The Gollancz Book of South Asian Science Fiction,Tarun K. Saint,Tarun K. Saint,Sci-Fi,Science Fiction,North,4,2019,the gollancz book of south asian science fiction||tarun k saint,0,
+CAT-0182,M-0057,9780891145434,,Make Time,Make Time,Jake Knapp,Jake Knapp,Self Help,Self-Help,Central,1,2018,make time||jake knapp,1,DUP-003
+CAT-0026,M-0086,9781241034344,9781241034344,The Dark Forest,The Dark Forest,Cixin Liu,Cixin Liu,Science Fiction,Science Fiction,Central,4,2008,the dark forest||cixin liu,0,
+CAT-0079,M-0052,9780811106863,9780811106863,Introduction to Algorithms,Introduction to Algorithms,Thomas H. Cormen,Thomas H. Cormen,Tech,Science & Technology,North,2,1990,introduction to algorithms||thomas h cormen,0,
+CAT-0091,M-0045,052112347X,9780521123471,I Am Malala,I Am Malala,Malala Yousafzai,Malala Yousafzai,biography ,Biography,North,8,2013,i am malala||malala yousafzai,1,DUP-004
+CAT-0032,M-0044,9781481042871,9781481042871,Hyperion,Hyperion,Dan Simmons,Dan Simmons,Science Fiction,Science Fiction,East,1,1989,hyperion||dan simmons,1,DUP-005
+CAT-0074,M-0102,9788801100105,9788801100105,The Pragmatic Programmer,The Pragmatic Programmer,David Thomas,David Thomas,Science,Science & Technology,North,4,1999,the pragmatic programmer||david thomas,0,
+CAT-0169,M-0044,1481042874,9781481042871,HYPERION,HYPERION,Dan Simmons,Dan Simmons,sci-fi,Science Fiction,East,1,1989,hyperion||dan simmons,1,DUP-005
+CAT-0101,M-0063,9789631137422,9789631137422,Mindset,Mindset,Carol S. Dweck,Carol S. Dweck,Self-Help,Self-Help,Central,2,2006,mindset||carol s dweck,0,
+CAT-0051,M-0049,9-67-106858-8,9789671068588,India After Gandhi,India After Gandhi,Ramachandra Guha,Ramachandra Guha,History & Heritage,History,North,2,2007,india after gandhi||ramachandra guha,0,
+CAT-0111,M-0051,9789831150825,9789831150825,Indian Polity,Indian Polity,M. Laxmikanth,M. Laxmikanth,Reference Books,Reference,East,4,2023,indian polity||m laxmikanth,0,
+CAT-0025,M-0113,9780751033199,9780751033199,Three-Body Problem,Three-Body Problem,Cixin Liu,Cixin Liu,Sci-Fi,Science Fiction,East,2,2008,threebody problem||cixin liu,0,
+CAT-0081,M-0119,9789801109693,9789801109693,Wings of Fire,Wings of Fire,A.P.J. Abdul Kalam,A.P.J. Abdul Kalam,Memoir,Biography,East,1,1999,wings of fire||apj abdul kalam,1,DUP-006
+CAT-0180,M-0031,,,educated,educated,Tara Westover,Tara Westover,Biographies,Biography,Central,1,2018,educated||tara westover,1,DUP-007
+CAT-0097,M-0025,9781651131527,9781651131527,Deep Work,Deep Work,Cal Newport,Cal Newport,self-help,Self-Help,Central,2,2016,deep work||cal newport,0,
+CAT-0112,M-0050,9780281152483,9780281152483,Indian Economy,Indian Economy,Ramesh Singh,Ramesh Singh,reference,Reference,North,6,2024,indian economy||ramesh singh,1,DUP-008
+CAT-0133,M-0112,8411094766,9788411094764,"THINKING, FAST AND SLOW","THINKING, FAST AND SLOW",Daniel Kahneman,Daniel Kahneman,Tech,Science & Technology,Central,1,2011,thinking fast and slow||daniel kahneman,1,DUP-009
+CAT-0172,M-0021,9780271098807,9780271098807, Clean Code ,Clean Code,Robert C. Martin,Robert C. Martin,Sci & Tech,Science & Technology,North,5,2008,clean code||robert c martin,1,DUP-010
+CAT-0003,M-0110,9781131002798,9781131002798,The White Tiger,The White Tiger,Aravind Adiga,Aravind Adiga,Fiction ,Fiction,Central,3,2008,the white tiger||aravind adiga,0,
+CAT-0127,M-0046,8-52-113328-6,9788521133285,Ikigai,Ikigai,Hector Garcia,Hector Garcia,Personal Development,Self-Help,East,2,2016,ikigai||hector garcia,1,DUP-011
+CAT-0062,M-0024,0331083612,9780331083613,Courting India,Courting India,Nandini Das,Nandini Das,History,History,North,2,2023,courting india||nandini das,0,
+CAT-0145,M-0065,,,open,open,Andre Agassi,Andre Agassi,Memoir,Biography,East,3,2009,open||andre agassi,1,DUP-012
+CAT-0163,M-0058,978-9-23-100964-8,9789231009648,Malgudi Days,Malgudi Days,R.K. Narayan,R.K. Narayan,Fiction,Fiction,North,1,1943,malgudi days||rk narayan,1,DUP-013
+CAT-0149,M-0089,1561015431,9781561015436,THE FOREST OF ENCHANTMENTS,THE FOREST OF ENCHANTMENTS,Chitra Banerjee Divakaruni,Chitra Banerjee Divakaruni,Fiction ,Fiction,North,1,2019,the forest of enchantments||chitra banerjee divakaruni,1,DUP-014
+CAT-0006,M-0115,9781101007334,9781101007334,Train to Pakistan,Train to Pakistan,Khushwant Singh,Khushwant Singh,General Fiction,Fiction,North,3,1956,train to pakistan||khushwant singh,1,DUP-015
+CAT-0179,M-0077,9891086364,9789891086362,SPQR,SPQR,Mary Beard,Mary Beard,history,History,Central,2,2015,spqr||mary beard,1,DUP-016
+CAT-0096,M-0103,9781241130398,9781241130398,The Psychology of Money,The Psychology of Money,Morgan Housel,Morgan Housel,Personal Development,Self-Help,East,3,2020,the psychology of money||morgan housel,1,DUP-017
+CAT-0022,M-0035,9788681028865,9788681028865,Foundation,Foundation,Isaac Asimov,Isaac Asimov,Science Fiction,Science Fiction,Central,1,1951,foundation||isaac asimov,1,DUP-018
+CAT-0087,M-0069,9781411117990,9781411117990,Playing It My Way,Playing It My Way,Sachin Tendulkar,Sachin Tendulkar,biography ,Biography,Central,3,2014,playing it my way||sachin tendulkar,0,
+CAT-0143,M-0048,1721163433,9781721163434,INDIA 2025 REFERENCE ANNUAL,INDIA 2025 REFERENCE ANNUAL,Publications Division,Publications Division,reference,Reference,East,2,2025,india 2025 reference annual||publications division,1,DUP-019
+CAT-0136,M-0106,1-79-100574-8,9781791005740,The Shadow Lines,The Shadow Lines,Amitav Ghosh,Amitav Ghosh,General Fiction,Fiction,North,1,1988,the shadow lines||amitav ghosh,1,DUP-020
+CAT-0098,M-0046,978-8-52-113328-5,9788521133285,Ikigai,Ikigai,Hector Garcia,Hector Garcia,Personal Development,Self-Help,North,3,2016,ikigai||hector garcia,1,DUP-011
+CAT-0050,M-0027,9781531067199,9781531067199,Diary of a Wimpy Kid,Diary of a Wimpy Kid,Jeff Kinney,Jeff Kinney,kids ,Children,North,1,2007,diary of a wimpy kid||jeff kinney,0,
+CAT-0039,M-0018,9781641052191,9781641052191,Charlie and the Chocolate Factory,Charlie and the Chocolate Factory,Roald Dahl,Roald Dahl,Childrens,Children,Central,2,1964,charlie and the chocolate factory||roald dahl,1,DUP-021
+CAT-0002,M-0003,978-0-23-100180-9,9780231001809,A Fine Balance,A Fine Balance,Rohinton Mistry,Rohinton Mistry,Fiction,Fiction,North,4,1995,a fine balance||rohinton mistry,0,
+CAT-0162,M-0042,9780851056319,9780851056319, Harry Potter and the Philosopher's Stone ,Harry Potter and the Philosopher's Stone,J.K. Rowling,J.K. Rowling,Childrens,Children,Central,1,1997,harry potter and the philosophers stone||jk rowling,1,DUP-022
+CAT-0154,M-0045,052112347X,9780521123471,I AM MALALA,I AM MALALA,Malala Yousafzai,Malala Yousafzai,biography ,Biography,North,4,2013,i am malala||malala yousafzai,1,DUP-004
+CAT-0107,M-0057,9780891145431,9780891145431,Make Time,Make Time,Jake Knapp,Jake Knapp,self-help,Self-Help,North,8,2018,make time||jake knapp,1,DUP-003
+CAT-0066,M-0002,9788501089205,9788501089205,A Brief History of Time,A Brief History of Time,Stephen Hawking,Stephen Hawking,Technology,Science & Technology,Central,4,1988,a brief history of time||stephen hawking,0,
+CAT-0106,M-0034,9780311144273,9780311144273,Essentialism,Essentialism,Greg McKeown,Greg McKeown,Self Help,Self-Help,East,4,2014,essentialism||greg mckeown,0,
+CAT-0104,M-0081,9788841141496,9788841141496,The Almanack of Naval Ravikant,The Almanack of Naval Ravikant,Eric Jorgenson,Eric Jorgenson,Self Help,Self-Help,North,3,2020,the almanack of naval ravikant||eric jorgenson,0,
+CAT-0147,M-0033,9789241039918,9789241039918, Ender's Game ,Ender's Game,Orson Scott Card,Orson Scott Card,SciFi,Science Fiction,North,1,1985,enders game||orson scott card,1,DUP-023
+CAT-0063,M-0104,1-61-108501-2,9781611085013,The Rise and Fall of the Third Reich,The Rise and Fall of the Third Reich,William L. Shirer,William L. Shirer,History,History,North,2,1960,the rise and fall of the third reich||william l shirer,1,DUP-024
+CAT-0018,M-0118,9781441023698,9781441023698,Where the Crawdads Sing,Where the Crawdads Sing,Delia Owens,Delia Owens,Fiction,Fiction,East,4,2018,where the crawdads sing||delia owens,0,
+CAT-0121,M-0119,978-9-80-110969-3,9789801109693,Wings of Fire,Wings of Fire,A.P.J. Abdul Kalam,A.P.J. Abdul Kalam,biography ,Biography,Central,1,1999,wings of fire||apj abdul kalam,1,DUP-006
+CAT-0076,M-0105,978-9-16-110280-8,9789161102808,The Selfish Gene,The Selfish Gene,Richard Dawkins,Richard Dawkins,Technology,Science & Technology,East,6,1976,the selfish gene||richard dawkins,0,
+CAT-0024,M-0099,9788841031766,9788841031766,The Martian,The Martian,Andy Weir,Andy Weir,Science-Fiction,Science Fiction,Central,2,2011,the martian||andy weir,1,DUP-025
+CAT-0036,M-0038,9789201048004,9789201048004,Grandma's Bag of Stories,Grandma's Bag of Stories,Sudha Murty,Sudha Murty,kids ,Children,East,7,2012,grandmas bag of stories||sudha murty,0,
+CAT-0023,M-0070,9788811030485,9788811030485,Project Hail Mary,Project Hail Mary,Andy Weir,Andy Weir,SciFi,Science Fiction,Central,3,2021,project hail mary||andy weir,1,DUP-026
+CAT-0119,M-0022,9788411162067,9788411162067,Collins World Atlas,Collins World Atlas,Collins,Collins,Reference Books,Reference,North,3,2021,collins world atlas||collins,0,
+CAT-0069,M-0088,9781741093322,9781741093322,The Emperor of All Maladies,The Emperor of All Maladies,Siddhartha Mukherjee,Siddhartha Mukherjee,Tech,Science & Technology,North,5,2010,the emperor of all maladies||siddhartha mukherjee,0,
+CAT-0138,M-0014,9780291108579,9780291108579, Brief Answers to the Big Questions ,Brief Answers to the Big Questions,Stephen Hawking,Stephen Hawking,Sci & Tech,Science & Technology,East,4,2018,brief answers to the big questions||stephen hawking,1,DUP-027
+CAT-0031,M-0020,9781431041428,9781431041428,Children of Time,Children of Time,Adrian Tchaikovsky,Adrian Tchaikovsky,SciFi,Science Fiction,East,2,2015,children of time||adrian tchaikovsky,1,DUP-028
+CAT-0073,M-0021,978-0-27-109880-7,9780271098807,Clean Code,Clean Code,Robert C. Martin,Robert C. Martin,Science,Science & Technology,East,8,2008,clean code||robert c martin,1,DUP-010
+CAT-0010,M-0114,0-68-101267-6,9780681012677,Tomb of Sand,Tomb of Sand,Geetanjali Shree,Geetanjali Shree,Fiction,Fiction,North,8,2018,tomb of sand||geetanjali shree,0,
+CAT-0064,M-0077,978-9-89-108636-2,9789891086362,SPQR,SPQR,Mary Beard,Mary Beard,History,History,Central,4,2015,spqr||mary beard,1,DUP-016
+CAT-0089,M-0032,8681120786,9788681120781,Einstein: His Life and Universe,Einstein: His Life and Universe,Walter Isaacson,Walter Isaacson,biography ,Biography,North,5,2007,einstein his life and universe||walter isaacson,1,DUP-029
+CAT-0067,M-0023,8-48-109071-9,9788481090710,Cosmos,Cosmos,Carl Sagan,Carl Sagan,Tech,Science & Technology,East,6,1980,cosmos||carl sagan,0,
+CAT-0160,M-0062,,,midnight's children,midnight's children,Salman Rushdie,Salman Rushdie,FICTION,Fiction,East,2,1981,midnights children||salman rushdie,1,DUP-030
+CAT-0070,M-0112,8411094766,9788411094764,"Thinking, Fast and Slow","Thinking, Fast and Slow",Daniel Kahneman,Daniel Kahneman,Sci & Tech,Science & Technology,Central,1,2011,thinking fast and slow||daniel kahneman,1,DUP-009
+CAT-0040,M-0019,9789571053714,9789571053714,Charlotte's Web,Charlotte's Web,E.B. White,E.B. White,kids ,Children,Central,1,1952,charlottes web||eb white,0,
+CAT-0037,M-0098,9781781049815,9781781049815,The Magic Drum,The Magic Drum,Sudha Murty,Sudha Murty,Children's,Children,East,1,2006,the magic drum||sudha murty,1,DUP-031
+CAT-0171,M-0074,0-80-107130-5,9780801071300,Sapiens,Sapiens,Yuval Noah Harari,Yuval Noah Harari,history,History,East,2,2011,sapiens||yuval noah harari,1,DUP-032
+CAT-0140,M-0005,978-8-54-101134-1,9788541011341,A Suitable Boy,A Suitable Boy,Vikram Seth,Vikram Seth,Fiction,Fiction,North,5,1993,a suitable boy||vikram seth,1,DUP-033
+CAT-0046,M-0079,9781831061958,9781831061958,Swami and Friends,Swami and Friends,R.K. Narayan,R.K. Narayan,Kids,Children,North,4,1935,swami and friends||rk narayan,1,DUP-002
+CAT-0100,M-0059,9788611136073,9788611136073,Man's Search for Meaning,Man's Search for Meaning,Viktor E. Frankl,Viktor E. Frankl,Self-Help,Self-Help,North,4,1946,mans search for meaning||viktor e frankl,0,
+CAT-0141,M-0020,978-1-43-104142-8,9781431041428,Children of Time,Children of Time,Adrian Tchaikovsky,Adrian Tchaikovsky,Sci-Fi,Science Fiction,East,2,2015,children of time||adrian tchaikovsky,1,DUP-028
+CAT-0043,M-0068,9780171057683,9780171057683,Percy Jackson and the Lightning Thief,Percy Jackson and the Lightning Thief,Rick Riordan,Rick Riordan,Childrens,Children,North,7,2005,percy jackson and the lightning thief||rick riordan,0,
+CAT-0125,M-0017,,,certificate physical and human geography,certificate physical and human geography,Goh Cheng Leong,Goh Cheng Leong,Ref,Reference,Central,2,1995,certificate physical and human geography||goh cheng leong,1,DUP-034
+CAT-0120,M-0048,9781721163434,9781721163434,India 2025 Reference Annual,India 2025 Reference Annual,Publications Division,Publications Division,Reference Books,Reference,North,4,2025,india 2025 reference annual||publications division,1,DUP-019
+CAT-0142,M-0020,1431041424,9781431041428,CHILDREN OF TIME,CHILDREN OF TIME,Adrian Tchaikovsky,Adrian Tchaikovsky,SciFi,Science Fiction,Central,2,2015,children of time||adrian tchaikovsky,1,DUP-028
+CAT-0072,M-0071,8-77-109727-9,9788771097276,Python for Data Analysis,Python for Data Analysis,Wes McKinney,Wes McKinney,Science & Technology,Science & Technology,Central,6,2012,python for data analysis||wes mckinney,0,
+CAT-0130,M-0104,978-1-61-108501-3,9781611085013,The Rise and Fall of the Third Reich,The Rise and Fall of the Third Reich,William L. Shirer,William L. Shirer,History & Heritage,History,North,3,1960,the rise and fall of the third reich||william l shirer,1,DUP-024
+CAT-0088,M-0065,9789581119219,9789581119219,Open,Open,Andre Agassi,Andre Agassi,biography ,Biography,Central,4,2009,open||andre agassi,1,DUP-012
+CAT-0095,M-0011,978-8-65-112900-4,9788651129004,Atomic Habits,Atomic Habits,James Clear,James Clear,Personal Development,Self-Help,East,3,2018,atomic habits||james clear,0,
+CAT-0175,M-0070,,,project hail mary,project hail mary,Andy Weir,Andy Weir,SciFi,Science Fiction,Central,2,2021,project hail mary||andy weir,1,DUP-026
+CAT-0158,M-0032,978-8-68-112078-1,9788681120781,Einstein: His Life and Universe,Einstein: His Life and Universe,Walter Isaacson,Walter Isaacson,Biographies,Biography,East,4,2007,einstein his life and universe||walter isaacson,1,DUP-029
+CAT-0011,M-0101,9788201014057,9788201014057,The Palace of Illusions,The Palace of Illusions,Chitra Banerjee Divakaruni,Chitra Banerjee Divakaruni,Fiction ,Fiction,East,8,2008,the palace of illusions||chitra banerjee divakaruni,1,DUP-035
+CAT-0146,M-0098,1-78-104981-5,9781781049815,The Magic Drum,The Magic Drum,Sudha Murty,Sudha Murty,Childrens,Children,Central,1,2006,the magic drum||sudha murty,1,DUP-031
+CAT-0009,M-0005,8541011348,9788541011341,A Suitable Boy,A Suitable Boy,Vikram Seth,Vikram Seth,FICTION,Fiction,North,6,1993,a suitable boy||vikram seth,1,DUP-033
+CAT-0166,M-0111,9-55-106466-6,9789551064662,The Wild Robot,The Wild Robot,Peter Brown,Peter Brown,kids ,Children,North,3,2016,the wild robot||peter brown,1,DUP-036
+CAT-0020,M-0100,9781441026071,9781441026071,The Midnight Library,The Midnight Library,Matt Haig,Matt Haig,Fiction,Fiction,East,5,2020,the midnight library||matt haig,0,
+CAT-0048,M-0111,9551064666,9789551064662,The Wild Robot,The Wild Robot,Peter Brown,Peter Brown,Childrens,Children,Central,2,2016,the wild robot||peter brown,1,DUP-036
+CAT-0148,M-0103,978-1-24-113039-8,9781241130398,The Psychology of Money,The Psychology of Money,Morgan Housel,Morgan Housel,Self-Help,Self-Help,East,2,2020,the psychology of money||morgan housel,1,DUP-017
+CAT-0086,M-0117,9789521116957,9789521116957,When Breath Becomes Air,When Breath Becomes Air,Paul Kalanithi,Paul Kalanithi,Biography,Biography,East,7,2016,when breath becomes air||paul kalanithi,0,
+CAT-0105,M-0040,9789371142809,9789371142809,Grit,Grit,Angela Duckworth,Angela Duckworth,Self Help,Self-Help,Central,3,2016,grit||angela duckworth,1,DUP-037
+CAT-0055,M-0030,9789711074111,9789711074111,Early Indians,Early Indians,Tony Joseph,Tony Joseph,History & Heritage,History,East,8,2018,early indians||tony joseph,0,
+CAT-0041,M-0095,9780181055013,9780181055013,The Jungle Book,The Jungle Book,Rudyard Kipling,Rudyard Kipling,Children,Children,North,3,1894,the jungle book||rudyard kipling,0,
+CAT-0113,M-0010,9231153935,9789231153938,Atlas of World History,Atlas of World History,DK Publishing,DK Publishing,Reference,Reference,Central,1,2018,atlas of world history||dk publishing,0,
+CAT-0094,M-0116,9788321127781,9788321127781,Unbreakable,Unbreakable,Mary Kom,Mary Kom,Biography,Biography,North,2,2013,unbreakable||mary kom,0,
+CAT-0054,M-0082,978-1-11-107266-7,9781111072667,The Anarchy,The Anarchy,William Dalrymple,William Dalrymple,history,History,East,2,2019,the anarchy||william dalrymple,0,
+CAT-0052,M-0087,9411069916,9789411069912,The Discovery of India,The Discovery of India,Jawaharlal Nehru,Jawaharlal Nehru,History & Heritage,History,North,7,1946,the discovery of india||jawaharlal nehru,0,
+CAT-0117,M-0039,978-9-88-115938-0,9789881159380,Gray's Anatomy for Students,Gray's Anatomy for Students,Richard L. Drake,Richard L. Drake,Reference Books,Reference,North,5,2019,grays anatomy for students||richard l drake,1,DUP-038
+CAT-0044,M-0084,978-1-52-105895-4,9781521058954,The Blue Umbrella,The Blue Umbrella,Ruskin Bond,Ruskin Bond,kids ,Children,East,3,1974,the blue umbrella||ruskin bond,0,
+CAT-0053,M-0074,0801071305,9780801071300,Sapiens,Sapiens,Yuval Noah Harari,Yuval Noah Harari,history,History,Central,4,2011,sapiens||yuval noah harari,1,DUP-032
+CAT-0156,M-0083,9-68-107690-7,9789681076900,The Argumentative Indian,The Argumentative Indian,Amartya Sen,Amartya Sen,World History,History,East,1,2005,the argumentative indian||amartya sen,1,DUP-039
+CAT-0058,M-0041,9811078513,9789811078514,"Guns, Germs, and Steel","Guns, Germs, and Steel",Jared Diamond,Jared Diamond,history,History,North,1,1997,guns germs and steel||jared diamond,0,
+CAT-0157,M-0035,9788681028865,9788681028865, Foundation ,Foundation,Isaac Asimov,Isaac Asimov,Science-Fiction,Science Fiction,Central,1,1951,foundation||isaac asimov,1,DUP-018
+CAT-0137,M-0014,0-29-110857-1,9780291108579,Brief Answers to the Big Questions,Brief Answers to the Big Questions,Stephen Hawking,Stephen Hawking,Sci & Tech,Science & Technology,North,3,2018,brief answers to the big questions||stephen hawking,1,DUP-027
+CAT-0152,M-0039,9789881159380,9789881159380, Gray's Anatomy for Students ,Gray's Anatomy for Students,Richard L. Drake,Richard L. Drake,Ref,Reference,North,2,2019,grays anatomy for students||richard l drake,1,DUP-038
+CAT-0124,M-0053,,,leonardo da vinci,leonardo da vinci,Walter Isaacson,Walter Isaacson,Biographies,Biography,North,2,2017,leonardo da vinci||walter isaacson,1,DUP-040
+CAT-0099,M-0080,9788481134582,9788481134582,The 7 Habits of Highly Effective People,The 7 Habits of Highly Effective People,Stephen R. Covey,Stephen R. Covey,Self Help,Self-Help,East,4,1989,the 7 habits of highly effective people||stephen r covey,0,
+CAT-0109,M-0066,9780281147977,9780281147977,Oxford English Dictionary Concise,Oxford English Dictionary Concise,Oxford University Press,Oxford University Press,Reference Books,Reference,North,4,2011,oxford english dictionary concise||oxford university press,0,
+CAT-0084,M-0012,9781621114109,9781621114109,Becoming,Becoming,Michelle Obama,Michelle Obama,Biographies,Biography,Central,5,2018,becoming||michelle obama,0,
+CAT-0015,M-0096,9788561019280,9788561019280,The Kite Runner,The Kite Runner,Khaled Hosseini,Khaled Hosseini,Fiction ,Fiction,North,3,2003,the kite runner||khaled hosseini,0,
+CAT-0090,M-0055,9780391122079,9780391122079,Long Walk to Freedom,Long Walk to Freedom,Nelson Mandela,Nelson Mandela,Biography,Biography,North,3,1994,long walk to freedom||nelson mandela,0,
+CAT-0102,M-0043,9788881138739,9788881138739,How to Win Friends and Influence People,How to Win Friends and Influence People,Dale Carnegie,Dale Carnegie,Self Help,Self-Help,Central,4,1936,how to win friends and influence people||dale carnegie,1,DUP-041
+CAT-0013,M-0037,9788391016930,9788391016930,Ghachar Ghochar,Ghachar Ghochar,Vivek Shanbhag,Vivek Shanbhag,Fiction,Fiction,North,5,2013,ghachar ghochar||vivek shanbhag,1,DUP-042
+CAT-0056,M-0036,9789581075355,9789581075355,Freedom at Midnight,Freedom at Midnight,Larry Collins,Larry Collins,History & Heritage,History,East,4,1975,freedom at midnight||larry collins,1,DUP-043
+CAT-0144,M-0048,,,india 2025 reference annual,india 2025 reference annual,Publications Division,Publications Division,Ref,Reference,Central,1,2025,india 2025 reference annual||publications division,1,DUP-019
+CAT-0174,M-0040,9371142804,9789371142809,GRIT,GRIT,Angela Duckworth,Angela Duckworth,self-help,Self-Help,East,2,2016,grit||angela duckworth,1,DUP-037
+CAT-0059,M-0108,9780371079492,9780371079492,The Silk Roads,The Silk Roads,Peter Frankopan,Peter Frankopan,History & Heritage,History,Central,4,2015,the silk roads||peter frankopan,0,
+CAT-0131,M-0050,978-0-28-115248-3,9780281152483,Indian Economy,Indian Economy,Ramesh Singh,Ramesh Singh,Ref,Reference,East,4,2024,indian economy||ramesh singh,1,DUP-008
+CAT-0161,M-0115,1-10-100733-8,9781101007334,Train to Pakistan,Train to Pakistan,Khushwant Singh,Khushwant Singh,Fiction,Fiction,Central,1,1956,train to pakistan||khushwant singh,1,DUP-015
+CAT-0077,M-0054,9781101104330,9781101104330,Life 3.0,Life 3.0,Max Tegmark,Max Tegmark,Sci & Tech,Science & Technology,Central,4,2017,life 30||max tegmark,0,
+CAT-0049,M-0008,9780161066190,9780161066190,Amma Tell Me About Diwali,Amma Tell Me About Diwali,Bhakti Mathur,Bhakti Mathur,Childrens,Children,East,1,2013,amma tell me about diwali||bhakti mathur,1,DUP-044
+CAT-0042,M-0042,0851056318,9780851056319,Harry Potter and the Philosopher's Stone,Harry Potter and the Philosopher's Stone,J.K. Rowling,J.K. Rowling,Children's,Children,North,1,1997,harry potter and the philosophers stone||jk rowling,1,DUP-022
+CAT-0167,M-0016,9788101139935,9788101139935, Can't Hurt Me ,Can't Hurt Me,David Goggins,David Goggins,Self Help,Self-Help,North,1,2018,cant hurt me||david goggins,1,DUP-045
+CAT-0128,M-0046,9788521133285,9788521133285, Ikigai ,Ikigai,Hector Garcia,Hector Garcia,Personal Development,Self-Help,North,1,2016,ikigai||hector garcia,1,DUP-011
+CAT-0075,M-0009,9788531101519,9788531101519,Astrophysics for People in a Hurry,Astrophysics for People in a Hurry,Neil deGrasse Tyson,Neil deGrasse Tyson,Sci & Tech,Science & Technology,North,2,2017,astrophysics for people in a hurry||neil degrasse tyson,0,
+CAT-0082,M-0109,9780561111476,9780561111476,The Story of My Experiments with Truth,The Story of My Experiments with Truth,M.K. Gandhi,M.K. Gandhi,Biography,Biography,North,8,1927,the story of my experiments with truth||mk gandhi,1,DUP-046
+CAT-0080,M-0014,9780291108579,9780291108579,Brief Answers to the Big Questions,Brief Answers to the Big Questions,Stephen Hawking,Stephen Hawking,Technology,Science & Technology,North,5,2018,brief answers to the big questions||stephen hawking,1,DUP-027
+CAT-0178,M-0060,978-0-88-114982-1,9780881149821,Manorama Yearbook 2025,Manorama Yearbook 2025,Malayala Manorama,Malayala Manorama,Reference,Reference,East,3,2025,manorama yearbook 2025||malayala manorama,1,DUP-047
+CAT-0159,M-0018,1641052198,9781641052191,CHARLIE AND THE CHOCOLATE FACTORY,CHARLIE AND THE CHOCOLATE FACTORY,Roald Dahl,Roald Dahl,Children's,Children,East,1,1964,charlie and the chocolate factory||roald dahl,1,DUP-021
+CAT-0155,M-0043,,,how to win friends and influence people,how to win friends and influence people,Dale Carnegie,Dale Carnegie,Self-Help,Self-Help,East,2,1936,how to win friends and influence people||dale carnegie,1,DUP-041
+CAT-0177,M-0008,9780161066190,9780161066190, Amma Tell Me About Diwali ,Amma Tell Me About Diwali,Bhakti Mathur,Bhakti Mathur,Kids,Children,Central,1,2013,amma tell me about diwali||bhakti mathur,1,DUP-044
+CAT-0164,M-0061,8801050798,9788801050790,MATILDA,MATILDA,Roald Dahl,Roald Dahl,kids ,Children,Central,1,1988,matilda||roald dahl,1,DUP-048
+CAT-0021,M-0029,978-9-50-102753-2,9789501027532,Dune,Dune,Frank Herbert,Frank Herbert,Science-Fiction,Science Fiction,Central,2,1965,dune||frank herbert,0,
+CAT-0019,M-0007,9780171024807,9780171024807,All the Light We Cannot See,All the Light We Cannot See,Anthony Doerr,Anthony Doerr,Fiction,Fiction,North,6,2014,all the light we cannot see||anthony doerr,1,DUP-001
+CAT-0114,M-0017,0-76-115510-4,9780761155102,Certificate Physical and Human Geography,Certificate Physical and Human Geography,Goh Cheng Leong,Goh Cheng Leong,Reference Books,Reference,North,4,1995,certificate physical and human geography||goh cheng leong,1,DUP-034
+CAT-0126,M-0017,0-76-115510-4,9780761155102,Certificate Physical and Human Geography,Certificate Physical and Human Geography,Goh Cheng Leong,Goh Cheng Leong,Reference Books,Reference,East,2,1995,certificate physical and human geography||goh cheng leong,1,DUP-034
+CAT-0150,M-0036,,,freedom at midnight,freedom at midnight,Larry Collins,Larry Collins,World History,History,Central,3,1975,freedom at midnight||larry collins,1,DUP-043
+CAT-0110,M-0060,0881149829,9780881149821,Manorama Yearbook 2025,Manorama Yearbook 2025,Malayala Manorama,Malayala Manorama,Reference Books,Reference,North,4,2025,manorama yearbook 2025||malayala manorama,1,DUP-047
+CAT-0103,M-0016,8-10-113993-1,9788101139935,Can't Hurt Me,Can't Hurt Me,David Goggins,David Goggins,self-help,Self-Help,East,1,2018,cant hurt me||david goggins,1,DUP-045
+CAT-0123,M-0053,9541125085,9789541125083,LEONARDO DA VINCI,LEONARDO DA VINCI,Walter Isaacson,Walter Isaacson,Biography,Biography,North,2,2017,leonardo da vinci||walter isaacson,1,DUP-040
+CAT-0016,M-0006,9780441020997,9780441020997,A Thousand Splendid Suns,A Thousand Splendid Suns,Khaled Hosseini,Khaled Hosseini,fiction,Fiction,North,3,2007,a thousand splendid suns||khaled hosseini,0,
+CAT-0008,M-0058,9789231009648,9789231009648,Malgudi Days,Malgudi Days,R.K. Narayan,R.K. Narayan,FICTION,Fiction,North,1,1943,malgudi days||rk narayan,1,DUP-013
+CAT-0118,M-0015,978-9-67-116039-8,9789671160398,CRC Handbook of Chemistry and Physics,CRC Handbook of Chemistry and Physics,John R. Rumble,John R. Rumble,reference,Reference,Central,3,2020,crc handbook of chemistry and physics||john r rumble,0,
+CAT-0078,M-0094,978-9-30-110596-6,9789301105966,The Innovators,The Innovators,Walter Isaacson,Walter Isaacson,Science & Technology,Science & Technology,Central,2,2014,the innovators||walter isaacson,0,
+CAT-0134,M-0112,,,"thinking, fast and slow","thinking, fast and slow",Daniel Kahneman,Daniel Kahneman,Science & Technology,Science & Technology,East,1,2011,thinking fast and slow||daniel kahneman,1,DUP-009
+CAT-0012,M-0089,978-1-56-101543-6,9781561015436,The Forest of Enchantments,The Forest of Enchantments,Chitra Banerjee Divakaruni,Chitra Banerjee Divakaruni,General Fiction,Fiction,Central,4,2019,the forest of enchantments||chitra banerjee divakaruni,1,DUP-014
+CAT-0057,M-0083,9-68-107690-7,9789681076900,The Argumentative Indian,The Argumentative Indian,Amartya Sen,Amartya Sen,history,History,Central,3,2005,the argumentative indian||amartya sen,1,DUP-039
+CAT-0129,M-0104,9781611085013,9781611085013, The Rise and Fall of the Third Reich ,The Rise and Fall of the Third Reich,William L. Shirer,William L. Shirer,history,History,North,1,1960,the rise and fall of the third reich||william l shirer,1,DUP-024
+CAT-0116,M-0085,9788771157901,9788771157901,The Chicago Manual of Style,The Chicago Manual of Style,University of Chicago Press,University of Chicago Press,Reference,Reference,Central,7,2017,the chicago manual of style||university of chicago press,0,
+CAT-0028,M-0076,9780771037153,9780771037153,Snow Crash,Snow Crash,Neal Stephenson,Neal Stephenson,Science Fiction,Science Fiction,East,2,1992,snow crash||neal stephenson,0,
+CAT-0132,M-0050,0281152489,9780281152483,INDIAN ECONOMY,INDIAN ECONOMY,Ramesh Singh,Ramesh Singh,Ref,Reference,Central,5,2024,indian economy||ramesh singh,1,DUP-008
+CAT-0093,M-0075,978-0-78-112625-0,9780781126250,Shoe Dog,Shoe Dog,Phil Knight,Phil Knight,Memoir,Biography,North,1,2016,shoe dog||phil knight,0,
+CAT-0115,M-0072,9781251156470,9781251156470,Roget's International Thesaurus,Roget's International Thesaurus,Barbara Ann Kipfer,Barbara Ann Kipfer,Reference Books,Reference,East,6,2010,rogets international thesaurus||barbara ann kipfer,0,
+CAT-0122,M-0119,9801109696,9789801109693,WINGS OF FIRE,WINGS OF FIRE,A.P.J. Abdul Kalam,A.P.J. Abdul Kalam,Memoir,Biography,East,1,1999,wings of fire||apj abdul kalam,1,DUP-006
+CAT-0017,M-0107,9781781022382,9781781022382,The Silent Patient,The Silent Patient,Alex Michaelides,Alex Michaelides,Fiction,Fiction,North,1,2019,the silent patient||alex michaelides,0,
+CAT-0030,M-0033,9789241039918,9789241039918,Ender's Game,Ender's Game,Orson Scott Card,Orson Scott Card,Science-Fiction,Science Fiction,North,2,1985,enders game||orson scott card,1,DUP-023
+CAT-0135,M-0106,,,the shadow lines,the shadow lines,Amitav Ghosh,Amitav Ghosh,FICTION,Fiction,East,3,1988,the shadow lines||amitav ghosh,1,DUP-020
+CAT-0108,M-0028,8401147026,9788401147029,Digital Minimalism,Digital Minimalism,Cal Newport,Cal Newport,Self-Help,Self-Help,East,3,2019,digital minimalism||cal newport,0,
+CAT-0033,M-0013,9780301044187,9780301044187,Brave New World,Brave New World,Aldous Huxley,Aldous Huxley,sci-fi,Science Fiction,North,2,1932,brave new world||aldous huxley,0,
+CAT-0014,M-0067,978-9-39-101787-3,9789391017873,Pachinko,Pachinko,Min Jin Lee,Min Jin Lee,Fiction ,Fiction,Central,3,2017,pachinko||min jin lee,0,
+CAT-0068,M-0090,9780111092088,9780111092088,The Gene,The Gene,Siddhartha Mukherjee,Siddhartha Mukherjee,Tech,Science & Technology,North,1,2016,the gene||siddhartha mukherjee,1,DUP-049
+CAT-0173,M-0099,978-8-84-103176-6,9788841031766,The Martian,The Martian,Andy Weir,Andy Weir,Science Fiction,Science Fiction,North,1,2011,the martian||andy weir,1,DUP-025
+CAT-0005,M-0106,1791005748,9781791005740,The Shadow Lines,The Shadow Lines,Amitav Ghosh,Amitav Ghosh,Fiction,Fiction,North,3,1988,the shadow lines||amitav ghosh,1,DUP-020
+CAT-0083,M-0078,9780411112769,9780411112769,Steve Jobs,Steve Jobs,Walter Isaacson,Walter Isaacson,Memoir,Biography,North,4,2011,steve jobs||walter isaacson,0,
+CAT-0151,M-0037,8-39-101693-5,9788391016930,Ghachar Ghochar,Ghachar Ghochar,Vivek Shanbhag,Vivek Shanbhag,Fiction,Fiction,East,4,2013,ghachar ghochar||vivek shanbhag,1,DUP-042
+CAT-0061,M-0056,9780771082306,9780771082306,Lords of the Deccan,Lords of the Deccan,Anirudh Kanisetti,Anirudh Kanisetti,World History,History,Central,7,2022,lords of the deccan||anirudh kanisetti,0,
+CAT-0092,M-0053,9789541125083,9789541125083,Leonardo da Vinci,Leonardo da Vinci,Walter Isaacson,Walter Isaacson,Biography,Biography,North,4,2017,leonardo da vinci||walter isaacson,1,DUP-040
+CAT-0004,M-0062,1131004469,9781131004464,Midnight's Children,Midnight's Children,Salman Rushdie,Salman Rushdie,FICTION,Fiction,Central,3,1981,midnights children||salman rushdie,1,DUP-030
+CAT-0176,M-0101,8-20-101405-7,9788201014057,The Palace of Illusions,The Palace of Illusions,Chitra Banerjee Divakaruni,Chitra Banerjee Divakaruni,FICTION,Fiction,Central,2,2008,the palace of illusions||chitra banerjee divakaruni,1,DUP-035
+CAT-0007,M-0093,978-1-45-100831-9,9781451008319,The Guide,The Guide,R.K. Narayan,R.K. Narayan,FICTION,Fiction,Central,8,1958,the guide||rk narayan,0,
+CAT-0170,M-0090,,,the gene,the gene,Siddhartha Mukherjee,Siddhartha Mukherjee,Science & Technology,Science & Technology,North,1,2016,the gene||siddhartha mukherjee,1,DUP-049
+CAT-0029,M-0097,9788781038849,9788781038849,The Left Hand of Darkness,The Left Hand of Darkness,Ursula K. Le Guin,Ursula K. Le Guin,Science Fiction,Science Fiction,East,2,1969,the left hand of darkness||ursula k le guin,0,
+CAT-0045,M-0073,9781371060626,9781371060626,Rusty Runs Away,Rusty Runs Away,Ruskin Bond,Ruskin Bond,Kids,Children,Central,2,1993,rusty runs away||ruskin bond,0,
+CAT-0065,M-0047,9788761087881,9788761087881,Incarnations,Incarnations,Sunil Khilnani,Sunil Khilnani,History,History,East,1,2016,incarnations||sunil khilnani,0,
+CAT-0139,M-0005,9788541011341,9788541011341, A Suitable Boy ,A Suitable Boy,Vikram Seth,Vikram Seth,Fiction,Fiction,East,2,1993,a suitable boy||vikram seth,1,DUP-033
+CAT-0034,M-0001,9788121045285,9788121045285,1984,1984,George Orwell,George Orwell,SciFi,Science Fiction,Central,8,1949,1984||george orwell,0,
+CAT-0181,M-0005,9788541011344,,A Suitable Boy,A Suitable Boy,Vikram Seth,Vikram Seth,General Fiction,Fiction,Central,1,1993,a suitable boy||vikram seth,1,DUP-033
+CAT-0071,M-0026,978-8-79-109635-8,9788791096358,Designing Data-Intensive Applications,Designing Data-Intensive Applications,Martin Kleppmann,Martin Kleppmann,Sci & Tech,Science & Technology,Central,2,2017,designing dataintensive applications||martin kleppmann,0,
+CAT-0001,M-0091,8241000014,9788241000010,The God of Small Things,The God of Small Things,Arundhati Roy,Arundhati Roy,Fiction ,Fiction,East,3,1997,the god of small things||arundhati roy,0,
+CAT-0153,M-0109,978-0-56-111147-6,9780561111476,The Story of My Experiments with Truth,The Story of My Experiments with Truth,M.K. Gandhi,M.K. Gandhi,biography ,Biography,East,2,1927,the story of my experiments with truth||mk gandhi,1,DUP-046
+CAT-0038,M-0061,8801050798,9788801050790,Matilda,Matilda,Roald Dahl,Roald Dahl,Childrens,Children,East,4,1988,matilda||roald dahl,1,DUP-048
+CAT-0085,M-0031,9789301115194,9789301115194,Educated,Educated,Tara Westover,Tara Westover,Biography,Biography,East,2,2018,educated||tara westover,1,DUP-007

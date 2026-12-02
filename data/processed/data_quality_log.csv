@@ -1,0 +1,13 @@
+issue_type,dataset,total_checked,count_fixed,count_unresolved,details
+Catalogue ISBN format / ISBN-10 conversion,catalogue,182,80,15,"80 ISBNs normalised (hyphens/ISBN-10); 13 blank, 2 invalid check digit"
+Catalogue duplicate records merged,catalogue,182,62,0,182 raw records consolidated into 120 master titles (49 duplicate groups)
+Catalogue category variants standardised,catalogue,182,133,0,Mapped Sci-Fi/Kids/casing variants to 8 canonical categories
+Duplicate invoice numbers removed,invoices,124,6,0,Dropped 6 exact duplicate invoice_no rows
+Vendor name variants standardised,invoices,118,83,0,"Normalised whitespace, casing, and suffixes (Ltd/Pvt/India) to 4 canonical vendors"
+Invoice ISBN format / invalid check digit,invoices,118,60,1,60 ISBNs normalised; 1 invalid check digit(s)
+Missing invoice amount recovered (qty x unit_price),invoices,118,14,5,Recovered 14 amounts; 5 unrecoverable (flagged needs_review)
+Missing invoice category filled via catalogue ISBN,invoices,118,17,1,Filled 17 categories from catalogue; 1 unmatched (flagged needs_review)
+Non-positive invoice quantities flagged,invoices,118,0,3,Flagged 3 rows with qty <= 0 as needs_review
+Loans linked to master titles,loans,4541,4541,0,Linked 4541 loan rows via record_id to deduplicated master_id
+Purchase request ISBNs normalised,requests,80,49,0,49 request ISBNs converted/cleaned; 20 requests for unheld new titles
+Purchase request categories standardised,requests,80,53,0,53 request category variants mapped to canonical categories

@@ -1,0 +1,183 @@
+record_id,isbn,title,author,category,branch,copies,publication_year
+CAT-0060,978-9-16-108120-2,A History of Ancient and Early Medieval India,Upinder Singh,World History,Central,4,2008
+CAT-0168,978-0-17-102480-7,All the Light We Cannot See,Anthony Doerr,FICTION,North,2,2014
+CAT-0027,9-86-103566-4,Neuromancer,William Gibson,sci-fi,East,4,1984
+CAT-0047,9780621063141,Wonder,R.J. Palacio,Children's,East,2,2012
+CAT-0165,,swami and friends,R.K. Narayan,Children's,Central,2,1935
+CAT-0035,9780491046732,The Gollancz Book of South Asian Science Fiction,Tarun K. Saint,Sci-Fi,North,4,2019
+CAT-0182,9780891145434,Make Time,Jake Knapp,Self Help,Central,1,2018
+CAT-0026,9781241034344,The Dark Forest,Cixin Liu,Science Fiction,Central,4,2008
+CAT-0079,9780811106863,Introduction to Algorithms,Thomas H. Cormen,Tech,North,2,1990
+CAT-0091,052112347X,I Am Malala,Malala Yousafzai,biography ,North,8,2013
+CAT-0032,9781481042871,Hyperion,Dan Simmons,Science Fiction,East,1,1989
+CAT-0074,9788801100105,The Pragmatic Programmer,David Thomas,Science,North,4,1999
+CAT-0169,1481042874,HYPERION,Dan Simmons,sci-fi,East,1,1989
+CAT-0101,9789631137422,Mindset,Carol S. Dweck,Self-Help,Central,2,2006
+CAT-0051,9-67-106858-8,India After Gandhi,Ramachandra Guha,History & Heritage,North,2,2007
+CAT-0111,9789831150825,Indian Polity,M. Laxmikanth,Reference Books,East,4,2023
+CAT-0025,9780751033199,Three-Body Problem,Cixin Liu,Sci-Fi,East,2,2008
+CAT-0081,9789801109693,Wings of Fire,A.P.J. Abdul Kalam,Memoir,East,1,1999
+CAT-0180,,educated,Tara Westover,Biographies,Central,1,2018
+CAT-0097,9781651131527,Deep Work,Cal Newport,self-help,Central,2,2016
+CAT-0112,9780281152483,Indian Economy,Ramesh Singh,reference,North,6,2024
+CAT-0133,8411094766,"THINKING, FAST AND SLOW",Daniel Kahneman,Tech,Central,1,2011
+CAT-0172,9780271098807, Clean Code ,Robert C. Martin,Sci & Tech,North,5,2008
+CAT-0003,9781131002798,The White Tiger,Aravind Adiga,Fiction ,Central,3,2008
+CAT-0127,8-52-113328-6,Ikigai,Hector Garcia,Personal Development,East,2,2016
+CAT-0062,0331083612,Courting India,Nandini Das,History,North,2,2023
+CAT-0145,,open,Andre Agassi,Memoir,East,3,2009
+CAT-0163,978-9-23-100964-8,Malgudi Days,R.K. Narayan,Fiction,North,1,1943
+CAT-0149,1561015431,THE FOREST OF ENCHANTMENTS,Chitra Banerjee Divakaruni,Fiction ,North,1,2019
+CAT-0006,9781101007334,Train to Pakistan,Khushwant Singh,General Fiction,North,3,1956
+CAT-0179,9891086364,SPQR,Mary Beard,history,Central,2,2015
+CAT-0096,9781241130398,The Psychology of Money,Morgan Housel,Personal Development,East,3,2020
+CAT-0022,9788681028865,Foundation,Isaac Asimov,Science Fiction,Central,1,1951
+CAT-0087,9781411117990,Playing It My Way,Sachin Tendulkar,biography ,Central,3,2014
+CAT-0143,1721163433,INDIA 2025 REFERENCE ANNUAL,Publications Division,reference,East,2,2025
+CAT-0136,1-79-100574-8,The Shadow Lines,Amitav Ghosh,General Fiction,North,1,1988
+CAT-0098,978-8-52-113328-5,Ikigai,Hector Garcia,Personal Development,North,3,2016
+CAT-0050,9781531067199,Diary of a Wimpy Kid,Jeff Kinney,kids ,North,1,2007
+CAT-0039,9781641052191,Charlie and the Chocolate Factory,Roald Dahl,Childrens,Central,2,1964
+CAT-0002,978-0-23-100180-9,A Fine Balance,Rohinton Mistry,Fiction,North,4,1995
+CAT-0162,9780851056319, Harry Potter and the Philosopher's Stone ,J.K. Rowling,Childrens,Central,1,1997
+CAT-0154,052112347X,I AM MALALA,Malala Yousafzai,biography ,North,4,2013
+CAT-0107,9780891145431,Make Time,Jake Knapp,self-help,North,8,2018
+CAT-0066,9788501089205,A Brief History of Time,Stephen Hawking,Technology,Central,4,1988
+CAT-0106,9780311144273,Essentialism,Greg McKeown,Self Help,East,4,2014
+CAT-0104,9788841141496,The Almanack of Naval Ravikant,Eric Jorgenson,Self Help,North,3,2020
+CAT-0147,9789241039918, Ender's Game ,Orson Scott Card,SciFi,North,1,1985
+CAT-0063,1-61-108501-2,The Rise and Fall of the Third Reich,William L. Shirer,History,North,2,1960
+CAT-0018,9781441023698,Where the Crawdads Sing,Delia Owens,Fiction,East,4,2018
+CAT-0121,978-9-80-110969-3,Wings of Fire,A.P.J. Abdul Kalam,biography ,Central,1,1999
+CAT-0076,978-9-16-110280-8,The Selfish Gene,Richard Dawkins,Technology,East,6,1976
+CAT-0024,9788841031766,The Martian,Andy Weir,Science-Fiction,Central,2,2011
+CAT-0036,9789201048004,Grandma's Bag of Stories,Sudha Murty,kids ,East,7,2012
+CAT-0023,9788811030485,Project Hail Mary,Andy Weir,SciFi,Central,3,2021
+CAT-0119,9788411162067,Collins World Atlas,Collins,Reference Books,North,3,2021
+CAT-0069,9781741093322,The Emperor of All Maladies,Siddhartha Mukherjee,Tech,North,5,2010
+CAT-0138,9780291108579, Brief Answers to the Big Questions ,Stephen Hawking,Sci & Tech,East,4,2018
+CAT-0031,9781431041428,Children of Time,Adrian Tchaikovsky,SciFi,East,2,2015
+CAT-0073,978-0-27-109880-7,Clean Code,Robert C. Martin,Science,East,8,2008
+CAT-0010,0-68-101267-6,Tomb of Sand,Geetanjali Shree,Fiction,North,8,2018
+CAT-0064,978-9-89-108636-2,SPQR,Mary Beard,History,Central,4,2015
+CAT-0089,8681120786,Einstein: His Life and Universe,Walter Isaacson,biography ,North,5,2007
+CAT-0067,8-48-109071-9,Cosmos,Carl Sagan,Tech,East,6,1980
+CAT-0160,,midnight's children,Salman Rushdie,FICTION,East,2,1981
+CAT-0070,8411094766,"Thinking, Fast and Slow",Daniel Kahneman,Sci & Tech,Central,1,2011
+CAT-0040,9789571053714,Charlotte's Web,E.B. White,kids ,Central,1,1952
+CAT-0037,9781781049815,The Magic Drum,Sudha Murty,Children's,East,1,2006
+CAT-0171,0-80-107130-5,Sapiens,Yuval Noah Harari,history,East,2,2011
+CAT-0140,978-8-54-101134-1,A Suitable Boy,Vikram Seth,Fiction,North,5,1993
+CAT-0046,9781831061958,Swami and Friends,R.K. Narayan,Kids,North,4,1935
+CAT-0100,9788611136073,Man's Search for Meaning,Viktor E. Frankl,Self-Help,North,4,1946
+CAT-0141,978-1-43-104142-8,Children of Time,Adrian Tchaikovsky,Sci-Fi,East,2,2015
+CAT-0043,9780171057683,Percy Jackson and the Lightning Thief,Rick Riordan,Childrens,North,7,2005
+CAT-0125,,certificate physical and human geography,Goh Cheng Leong,Ref,Central,2,1995
+CAT-0120,9781721163434,India 2025 Reference Annual,Publications Division,Reference Books,North,4,2025
+CAT-0142,1431041424,CHILDREN OF TIME,Adrian Tchaikovsky,SciFi,Central,2,2015
+CAT-0072,8-77-109727-9,Python for Data Analysis,Wes McKinney,Science & Technology,Central,6,2012
+CAT-0130,978-1-61-108501-3,The Rise and Fall of the Third Reich,William L. Shirer,History & Heritage,North,3,1960
+CAT-0088,9789581119219,Open,Andre Agassi,biography ,Central,4,2009
+CAT-0095,978-8-65-112900-4,Atomic Habits,James Clear,Personal Development,East,3,2018
+CAT-0175,,project hail mary,Andy Weir,SciFi,Central,2,2021
+CAT-0158,978-8-68-112078-1,Einstein: His Life and Universe,Walter Isaacson,Biographies,East,4,2007
+CAT-0011,9788201014057,The Palace of Illusions,Chitra Banerjee Divakaruni,Fiction ,East,8,2008
+CAT-0146,1-78-104981-5,The Magic Drum,Sudha Murty,Childrens,Central,1,2006
+CAT-0009,8541011348,A Suitable Boy,Vikram Seth,FICTION,North,6,1993
+CAT-0166,9-55-106466-6,The Wild Robot,Peter Brown,kids ,North,3,2016
+CAT-0020,9781441026071,The Midnight Library,Matt Haig,Fiction,East,5,2020
+CAT-0048,9551064666,The Wild Robot,Peter Brown,Childrens,Central,2,2016
+CAT-0148,978-1-24-113039-8,The Psychology of Money,Morgan Housel,Self-Help,East,2,2020
+CAT-0086,9789521116957,When Breath Becomes Air,Paul Kalanithi,Biography,East,7,2016
+CAT-0105,9789371142809,Grit,Angela Duckworth,Self Help,Central,3,2016
+CAT-0055,9789711074111,Early Indians,Tony Joseph,History & Heritage,East,8,2018
+CAT-0041,9780181055013,The Jungle Book,Rudyard Kipling,Children,North,3,1894
+CAT-0113,9231153935,Atlas of World History,DK Publishing,Reference,Central,1,2018
+CAT-0094,9788321127781,Unbreakable,Mary Kom,Biography,North,2,2013
+CAT-0054,978-1-11-107266-7,The Anarchy,William Dalrymple,history,East,2,2019
+CAT-0052,9411069916,The Discovery of India,Jawaharlal Nehru,History & Heritage,North,7,1946
+CAT-0117,978-9-88-115938-0,Gray's Anatomy for Students,Richard L. Drake,Reference Books,North,5,2019
+CAT-0044,978-1-52-105895-4,The Blue Umbrella,Ruskin Bond,kids ,East,3,1974
+CAT-0053,0801071305,Sapiens,Yuval Noah Harari,history,Central,4,2011
+CAT-0156,9-68-107690-7,The Argumentative Indian,Amartya Sen,World History,East,1,2005
+CAT-0058,9811078513,"Guns, Germs, and Steel",Jared Diamond,history,North,1,1997
+CAT-0157,9788681028865, Foundation ,Isaac Asimov,Science-Fiction,Central,1,1951
+CAT-0137,0-29-110857-1,Brief Answers to the Big Questions,Stephen Hawking,Sci & Tech,North,3,2018
+CAT-0152,9789881159380, Gray's Anatomy for Students ,Richard L. Drake,Ref,North,2,2019
+CAT-0124,   ,leonardo da vinci,Walter Isaacson,Biographies,North,2,2017
+CAT-0099,9788481134582,The 7 Habits of Highly Effective People,Stephen R. Covey,Self Help,East,4,1989
+CAT-0109,9780281147977,Oxford English Dictionary Concise,Oxford University Press,Reference Books,North,4,2011
+CAT-0084,9781621114109,Becoming,Michelle Obama,Biographies,Central,5,2018
+CAT-0015,9788561019280,The Kite Runner,Khaled Hosseini,Fiction ,North,3,2003
+CAT-0090,9780391122079,Long Walk to Freedom,Nelson Mandela,Biography,North,3,1994
+CAT-0102,9788881138739,How to Win Friends and Influence People,Dale Carnegie,Self Help,Central,4,1936
+CAT-0013,9788391016930,Ghachar Ghochar,Vivek Shanbhag,Fiction,North,5,2013
+CAT-0056,9789581075355,Freedom at Midnight,Larry Collins,History & Heritage,East,4,1975
+CAT-0144,   ,india 2025 reference annual,Publications Division,Ref,Central,1,2025
+CAT-0174,9371142804,GRIT,Angela Duckworth,self-help,East,2,2016
+CAT-0059,9780371079492,The Silk Roads,Peter Frankopan,History & Heritage,Central,4,2015
+CAT-0131,978-0-28-115248-3,Indian Economy,Ramesh Singh,Ref,East,4,2024
+CAT-0161,1-10-100733-8,Train to Pakistan,Khushwant Singh,Fiction,Central,1,1956
+CAT-0077,9781101104330,Life 3.0,Max Tegmark,Sci & Tech,Central,4,2017
+CAT-0049,9780161066190,Amma Tell Me About Diwali,Bhakti Mathur,Childrens,East,1,2013
+CAT-0042,0851056318,Harry Potter and the Philosopher's Stone,J.K. Rowling,Children's,North,1,1997
+CAT-0167,9788101139935, Can't Hurt Me ,David Goggins,Self Help,North,1,2018
+CAT-0128,9788521133285, Ikigai ,Hector Garcia,Personal Development,North,1,2016
+CAT-0075,9788531101519,Astrophysics for People in a Hurry,Neil deGrasse Tyson,Sci & Tech,North,2,2017
+CAT-0082,9780561111476,The Story of My Experiments with Truth,M.K. Gandhi,Biography,North,8,1927
+CAT-0080,9780291108579,Brief Answers to the Big Questions,Stephen Hawking,Technology,North,5,2018
+CAT-0178,978-0-88-114982-1,Manorama Yearbook 2025,Malayala Manorama,Reference,East,3,2025
+CAT-0159,1641052198,CHARLIE AND THE CHOCOLATE FACTORY,Roald Dahl,Children's,East,1,1964
+CAT-0155,,how to win friends and influence people,Dale Carnegie,Self-Help,East,2,1936
+CAT-0177,9780161066190, Amma Tell Me About Diwali ,Bhakti Mathur,Kids,Central,1,2013
+CAT-0164,8801050798,MATILDA,Roald Dahl,kids ,Central,1,1988
+CAT-0021,978-9-50-102753-2,Dune,Frank Herbert,Science-Fiction,Central,2,1965
+CAT-0019,9780171024807,All the Light We Cannot See,Anthony Doerr,Fiction,North,6,2014
+CAT-0114,0-76-115510-4,Certificate Physical and Human Geography,Goh Cheng Leong,Reference Books,North,4,1995
+CAT-0126,0-76-115510-4,Certificate Physical and Human Geography,Goh Cheng Leong,Reference Books,East,2,1995
+CAT-0150,,freedom at midnight,Larry Collins,World History,Central,3,1975
+CAT-0110,0881149829,Manorama Yearbook 2025,Malayala Manorama,Reference Books,North,4,2025
+CAT-0103,8-10-113993-1,Can't Hurt Me,David Goggins,self-help,East,1,2018
+CAT-0123,9541125085,LEONARDO DA VINCI,Walter Isaacson,Biography,North,2,2017
+CAT-0016,9780441020997,A Thousand Splendid Suns,Khaled Hosseini,fiction,North,3,2007
+CAT-0008,9789231009648,Malgudi Days,R.K. Narayan,FICTION,North,1,1943
+CAT-0118,978-9-67-116039-8,CRC Handbook of Chemistry and Physics,John R. Rumble,reference,Central,3,2020
+CAT-0078,978-9-30-110596-6,The Innovators,Walter Isaacson,Science & Technology,Central,2,2014
+CAT-0134,   ,"thinking, fast and slow",Daniel Kahneman,Science & Technology,East,1,2011
+CAT-0012,978-1-56-101543-6,The Forest of Enchantments,Chitra Banerjee Divakaruni,General Fiction,Central,4,2019
+CAT-0057,9-68-107690-7,The Argumentative Indian,Amartya Sen,history,Central,3,2005
+CAT-0129,9781611085013, The Rise and Fall of the Third Reich ,William L. Shirer,history,North,1,1960
+CAT-0116,9788771157901,The Chicago Manual of Style,University of Chicago Press,Reference,Central,7,2017
+CAT-0028,9780771037153,Snow Crash,Neal Stephenson,Science Fiction,East,2,1992
+CAT-0132,0281152489,INDIAN ECONOMY,Ramesh Singh,Ref,Central,5,2024
+CAT-0093,978-0-78-112625-0,Shoe Dog,Phil Knight,Memoir,North,1,2016
+CAT-0115,9781251156470,Roget's International Thesaurus,Barbara Ann Kipfer,Reference Books,East,6,2010
+CAT-0122,9801109696,WINGS OF FIRE,A.P.J. Abdul Kalam,Memoir,East,1,1999
+CAT-0017,9781781022382,The Silent Patient,Alex Michaelides,Fiction,North,1,2019
+CAT-0030,9789241039918,Ender's Game,Orson Scott Card,Science-Fiction,North,2,1985
+CAT-0135,,the shadow lines,Amitav Ghosh,FICTION,East,3,1988
+CAT-0108,8401147026,Digital Minimalism,Cal Newport,Self-Help,East,3,2019
+CAT-0033,9780301044187,Brave New World,Aldous Huxley,sci-fi,North,2,1932
+CAT-0014,978-9-39-101787-3,Pachinko,Min Jin Lee,Fiction ,Central,3,2017
+CAT-0068,9780111092088,The Gene,Siddhartha Mukherjee,Tech,North,1,2016
+CAT-0173,978-8-84-103176-6,The Martian,Andy Weir,Science Fiction,North,1,2011
+CAT-0005,1791005748,The Shadow Lines,Amitav Ghosh,Fiction,North,3,1988
+CAT-0083,9780411112769,Steve Jobs,Walter Isaacson,Memoir,North,4,2011
+CAT-0151,8-39-101693-5,Ghachar Ghochar,Vivek Shanbhag,Fiction,East,4,2013
+CAT-0061,9780771082306,Lords of the Deccan,Anirudh Kanisetti,World History,Central,7,2022
+CAT-0092,9789541125083,Leonardo da Vinci,Walter Isaacson,Biography,North,4,2017
+CAT-0004,1131004469,Midnight's Children,Salman Rushdie,FICTION,Central,3,1981
+CAT-0176,8-20-101405-7,The Palace of Illusions,Chitra Banerjee Divakaruni,FICTION,Central,2,2008
+CAT-0007,978-1-45-100831-9,The Guide,R.K. Narayan,FICTION,Central,8,1958
+CAT-0170,,the gene,Siddhartha Mukherjee,Science & Technology,North,1,2016
+CAT-0029,9788781038849,The Left Hand of Darkness,Ursula K. Le Guin,Science Fiction,East,2,1969
+CAT-0045,9781371060626,Rusty Runs Away,Ruskin Bond,Kids,Central,2,1993
+CAT-0065,9788761087881,Incarnations,Sunil Khilnani,History,East,1,2016
+CAT-0139,9788541011341, A Suitable Boy ,Vikram Seth,Fiction,East,2,1993
+CAT-0034,9788121045285,1984,George Orwell,SciFi,Central,8,1949
+CAT-0181,9788541011344,A Suitable Boy,Vikram Seth,General Fiction,Central,1,1993
+CAT-0071,978-8-79-109635-8,Designing Data-Intensive Applications,Martin Kleppmann,Sci & Tech,Central,2,2017
+CAT-0001,8241000014,The God of Small Things,Arundhati Roy,Fiction ,East,3,1997
+CAT-0153,978-0-56-111147-6,The Story of My Experiments with Truth,M.K. Gandhi,biography ,East,2,1927
+CAT-0038,8801050798,Matilda,Roald Dahl,Childrens,East,4,1988
+CAT-0085,9789301115194,Educated,Tara Westover,Biography,East,2,2018
